@@ -1,0 +1,498 @@
+@font-face {
+    font-family: "Montserrat";
+    font-style: normal;
+    font-weight: 400;
+    src: url("../fonts/Montserrat-Regular.woff") format("woff");
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Montserrat";
+    font-style: normal;
+    font-weight: 600;
+    src: url("../fonts/Montserrat-SemiBold.woff") format("woff");
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Montserrat";
+    font-style: normal;
+    font-weight: 700;
+    src: url("../fonts/Montserrat-Bold.woff") format("woff");
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Montserrat";
+    font-style: normal;
+    font-weight: 400;
+    src: url("../fonts/Montserrat-Regular.woff2") format("woff2");
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Montserrat";
+    font-style: normal;
+    font-weight: 600;
+    src: url("../fonts/Montserrat-SemiBold.woff2") format("woff2");
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Montserrat";
+    font-style: normal;
+    font-weight: 700;
+    src: url("../fonts/Montserrat-Bold.woff2") format("woff2");
+    font-display: swap;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+a{
+    color: #000000;
+}
+
+body{
+    background-color: #e5e2e2;
+    font-family: "Montserrat", sans-serif;
+    color: #000000;
+}
+
+.wrapper{
+    max-width: 1350px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.title{
+    font-weight: 500;
+    font-size: 32px;
+}
+
+.description{
+    font-weight: 400;
+    font-size: 24px;
+    text-align: center;
+}
+
+.header {
+    position: relative;
+    margin-top: 20px;
+}
+
+.header .wrapper{
+    position: fixed;
+    right: 0;
+    top: 0;
+    left: 0;
+    z-index: 2000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: hsla(0, 4%, 89%, 0.685);
+}
+
+.logo {
+    width: 50%;
+    font-weight: 600;
+    font-size: 60px;
+}
+.header__list.active {
+    display: flex;
+    flex-direction: column;
+}
+
+.burger-btn {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+}
+
+.burger-btn span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background: #333;
+    margin: 5px 0;
+    transition: 0.3s;
+}
+
+/* Анимация крестика */
+.burger-btn.active span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+}
+.burger-btn.active span:nth-child(2) {
+    opacity: 0;
+}
+.burger-btn.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(7px, -7px);
+}
+
+.header__nav {
+    flex: 1;
+}
+
+.header__list {
+    display: flex;
+    justify-content: space-between;
+}
+
+.header__link {
+    font-weight: 400;
+    font-size: 32px;
+}
+
+.hero {
+    margin-top: 120px;
+}
+
+.hero .wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero__text {
+    text-align: center;
+}
+
+.hero__img {
+    border-radius: 50%;
+    width: 650px;
+    height: 650px;
+}
+
+.skills {
+    margin-top: 120px;
+}
+
+.skills .wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.skills__title {
+    text-align: center;
+}
+
+.skills__line {
+    position: relative;
+    margin-top: 30px;
+    width: 100%;
+    height: 1px;
+    background-color: #000000;
+}
+
+.skills__circle {
+    position: absolute;
+    top: -20px;
+    left: 48%;
+    width: 40px;
+    height: 40px;
+    background-color: #838080;;
+    border-radius: 50%;
+}
+
+.skills__description{
+    max-width: 575px;
+    margin-top: 30px;
+}
+
+.skills__container {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+        
+.skills__list {
+    position: relative;
+    left: -1300px;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    white-space: nowrap;
+    /* Без gap, чтобы элементы шли вплотную */
+}
+
+.skills__item {
+    flex-shrink: 0;      /* Запрещаем сжатие */
+    width: 175px;
+    height: 175px;
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: bold;
+    border: 10px solid #e0e0e0;
+    border-radius: 30px;
+    background-color: #ffc2c2;
+    color: white;
+}
+
+.skills__img {
+    width: 100px;
+    height: 100px;
+    background-color: #e0e0e0;
+    box-shadow: 
+    -6px -6px 12px #ffffff, 
+    /* Темная тень снизу и справа (имитирует глубину и тень элемента) */
+    6px 6px 12px #bebebe;
+  border-radius: 20px; /* Придает краям округлый, органичный вид */
+}
+
+.portfolio {
+    position: relative;
+    margin-top: 120px;
+}
+
+.portfolio__container {
+    display: flex;
+    justify-content: space-around;
+}
+
+.portfolio__container{
+    position: relative;
+}
+
+.portfolio__container--mobile{
+    display: none;
+}
+
+.portfolio__text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+}
+
+.portfolio__title {
+    text-align: center;
+}
+
+.portfolio__circle {
+    width: 40px;
+    height: 40px;
+    background-color: #838080;
+    border: 1px solid #000000;
+    border-radius: 50%;
+}
+
+.portfolio__circle--transparant{
+    background-color: #e5e2e2;
+}
+
+.portfolio__line {
+    position: absolute;
+    left: 0;
+    top: 99px;
+    z-index: -10;
+    width: 100%;
+    height: 1px;
+    background-color: #000000;
+}
+
+.portfolio__list-develop {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 90px;
+    margin-top: 90px;
+}
+
+.portfolio__description-develop {
+    margin-top: 25px;
+}
+
+.portfolio__list-design {
+    display: none;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 90px;
+    margin-top: 90px;
+}
+
+.portfolio__container-img{
+    height: 350px;
+    overflow: hidden;
+}
+
+.portfolio__description-design {
+    margin-top: 25px;
+}
+
+.contakts {
+    position: relative;
+    margin-top: 120px;
+}
+
+.contakts__text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contakts__title {
+
+}
+
+.contakts__circle {
+    width: 40px;
+    height: 40px;
+    background-color: #838080;;
+    border-radius: 50%;
+}
+
+.contakts__line {
+    position: absolute;
+    left: 0;
+    top: 59px;
+    z-index: -10;
+    width: 100%;
+    height: 1px;
+    background-color: #000000;
+}
+
+.contakts__container {
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.contskts__left {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.contakts__link {
+    text-align: center;
+    font-weight: 400;
+    font-size: 32px;
+}
+
+.contakts__right {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+@media(max-width:1210px){
+    .logo{
+        font-size: 46px;
+    }
+
+    .header__link{
+        font-size: 24px;
+    }
+
+    .hero__img{
+        width: 390px;
+        height: 390px;
+    }
+}
+
+@media(max-width:930px){
+    .logo{
+        font-size: 36px;
+    }
+
+    .header__link{
+        font-size: 18px;
+    }
+
+    .hero__img{
+        width: 325px;
+        height: 325px;
+    }
+}
+
+@media(max-width:870px){
+    .logo{
+        font-size: 24px;
+    }
+
+    .header .wrapper{
+        flex-direction: column;
+    }
+
+    .header__menu{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .header__item{
+        text-align: center;
+    }
+
+    .burger-btn{
+        display: block;
+    }
+
+    .header__list{
+        display: none;
+    }
+
+    .hero .wrapper{
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    .skills {
+        margin-top: 20px;
+    }
+
+    .portfolio {
+        margin-top: 20px;
+    }
+
+    .portfolio__container--pc{
+        display: none;
+    }
+
+    .portfolio__container--mobile{
+        display: block;
+        margin-top: 50px;
+    }
+
+    .portfolio__list-develop{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .portfolio__list-design{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .contakts__container{
+        flex-direction: column;
+        gap: 50px;
+        align-items: center;
+    }
+
+    .contskts__left{
+        align-items: center;
+    }
+}
+
+@media(max-width:425px){
+    .title{
+    font-size: 20px;
+    }
+
+    .description{
+        font-size: 16px;
+    }
+
+    .portfolio__line{
+        top: 69px;
+    }
+
+    .contakts__link{
+        font-size: 16px;
+    }
+}

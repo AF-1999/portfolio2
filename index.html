@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Александр Филиппов - создам сайт и нарисую макет</title>
+</head>
+<body>
+    <header class="header">
+        <div class="wrapper">
+            <div class="header__logo">
+                <a class="logo" href="index.html">Портфолио</a>
+            </div>            
+            <div class="header__menu">
+                <button class="burger-btn" id="burger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <nav class="header__nav">
+                    <ul class="header__list" id="menu">
+                        <li class="header__item">
+                            <a href="#about" class="header__link">О себе</a>
+                        </li>
+                        <li class="header__item">
+                            <a href="#skills" class="header__link">Навыки</a>
+                        </li>
+                        <li class="header__item">
+                            <a href="#portfolio" class="header__link">Портфолио</a>
+                        </li>
+                        <li class="header__item">
+                            <a href="#contakts" class="header__link">Контакты</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+            
+        </div>        
+    </header>
+    <section class="hero" id="about">
+        <div class="wrapper">
+            <div class="hero__text" >
+                <h1 class="title">Я, Александр Филиппов,<br> <b>веб программист</b> и <b>дизайнер</b></h1>
+                <p class="description">Разрабатываю сайты больше года и<br> создаю макеты</p>
+            </div>
+            <img src="img/my-photo.jpg" alt="" class="hero__img">
+        </div>
+    </section>
+    <section class="skills" id="skills">
+        <div class="wrapper">
+            <h2 class="title skills__title">Навыки</h2>
+            <div class="skills__line">
+                <div class="skills__circle"></div>
+            </div>
+            <p class="description skills__description">Могу создать сайт на чистом HTML/CSS/JS, а также на Wordpress или Tilda. <br> Ещё рисую макеты сайтов в Figma.</p>
+            <div class="skills__container">
+                <ul class="skills__list">
+                    <li class="skills__item">
+                        <img src="img/Навыки/CSS.png" alt="CSS 3" class="skills__img">
+                    </li>
+                    <li class="skills__item">
+                        <img src="img/Навыки/html.png" alt="HTML 5" class="skills__img">
+                    </li>
+                    <li class="skills__item">
+                        <img src="img/Навыки/JS.png" alt="JS 5" class="skills__img">
+                    </li>
+                    <li class="skills__item">
+                        <img src="img/Навыки/jquery.svg" alt="jquery" class="skills__img">
+                    </li>
+                    <li class="skills__item">
+                        <img src="img/Навыки/react.svg" alt="react" class="skills__img">
+                    </li>
+                    <li class="skills__item">
+                        <img src="img/Навыки/БЭМ.png" alt="БЭМ" class="skills__img">
+                    </li>
+                    <li class="skills__item">
+                        <img src="img/Навыки/figma.svg" alt="figma" class="skills__img">
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <section class="portfolio" id="portfolio">
+        <div class="wrapper">
+            <div class="portfolio__container portfolio__container--pc">
+                <div class="portfolio__text portfolio__btn1">
+                    <h2 class="title portfolio__title">Портфолио<br>разработка</h2>
+                    <div class="portfolio__circle portfolio__circle1"></div>
+                </div>
+                <div class="portfolio__text  portfolio__btn2">
+                    <h2 class="title portfolio__title">Портфолио<br>макеты</h2>
+                    <div class="portfolio__circle portfolio__circle2 portfolio__circle--transparant"></div>
+                </div>
+            <div class="portfolio__line"></div>
+            </div>
+            <div class="portfolio__container portfolio__container--mobile">
+                <div class="portfolio__text">
+                    <h2 class="title portfolio__title">Портфолио<br>разработка</h2>
+                    <div class="portfolio__circle portfolio__circle2 "></div>
+                </div>
+            <div class="portfolio__line"></div>
+            </div>
+            <ul class="portfolio__list-develop">
+                <li class="portfolio__card-develop">
+                    <a href="https://af-1999.github.io/Sturbacks-landing/" class="portfolio__link-develop">
+                        <div class="portfolio__container-img portfolio__container-img1">
+                            <img src="img/Разработка/Starbucks Landing.png" alt="Starbucks Landing" class="portfolio__img portfolio__img1">
+                        </div>
+                        <p class="description portfolio__description-develop">Starbucks Landing это сайт, созданный на чистом коде с анимацией, срезанными изображениями, зелеными “вспышками”</p>
+                    </a>
+                </li>
+                <li class="portfolio__card-develop">
+                    <a href="https://af-1999.github.io/beaty_saloon/" class="portfolio__link-develop">
+                        <div class="portfolio__container-img portfolio__container-img2">
+                            <img src="img/Разработка/Студия красоты Марины Бондаренко.png" alt="Студия красоты Марины Бондаренко" class="portfolio__img portfolio__img2">
+                        </div>
+                        <p class="description portfolio__description-develop">Салон красоты Марины Бондаренко это сайт, созданный на чистом коде с кнопками смены фотографий в галерее, аккардеонами</p>
+                    </a>
+                </li>
+                <li class="portfolio__card-develop">
+                    <a href="https://xn--80aaalcbd2abapeo3abh8bgwn9b2k.xn--p1ai/" class="portfolio__link-develop">
+                        <div class="portfolio__container-img portfolio__container-img3">
+                            <img src="img/Разработка/Куда сходить в Калининграде.png" alt="Куда сходить в Калининграде" class="portfolio__img portfolio__img3">
+                        </div>
+                        <p class="description portfolio__description-develop">Куда сходить в Калининграде это сайт, созданный на Tilda без шаблонов с помощью фотографий, текста , ссылок (номер телефона и иконки мессенджеров)</p>
+                    </a>
+                </li>
+            </ul>
+            <div class="portfolio__container portfolio__container--mobile">
+                <div class="portfolio__text">
+                    <h2 class="title portfolio__title">Портфолио<br>макеты</h2>
+                    <div class="portfolio__circle portfolio__circle2 "></div>
+                </div>
+            <div class="portfolio__line"></div>
+            </div>
+             <ul class="portfolio__list-design">
+                <li class="portfolio__card-design">
+                    <a href="https://www.figma.com/design/uK3e3iFFqyUnoYiCnALCtV/%D0%9F%D0%BE%D1%80%D1%82%D1%84%D0%BE%D0%BB%D0%B8%D0%BE?node-id=2-3&t=Cn3nv6L4Yt7F1Tvj-0" class="portfolio__link-design">
+                        <div class="portfolio__container-img">
+                            <img src="img/Макеты/Портфолио.png" alt="Макет в Figma сайта моего портфолио" class="portfolio__img">
+                        </div>
+                        <p class="description portfolio__description-design">Макет моего сайта портфолио, создал сам в Figma</p>
+                    </a>
+                </li>
+            </ul>           
+        </div>
+    </section>
+    <section class="contakts" id="contakts">
+        <div class="wrapper">
+            <div class="contakts__text">
+                <h2 class="title contakts__title">Контакты</h2>
+                <div class="contakts__circle"></div>
+            </div>
+            <div class="contakts__line"></div>
+            <div class="contakts__container">
+                <div class="contskts__left">
+                    <a href="mailto:sawok19992019@gmail.com" class="contakts__link">email: <b>sawok19992019@gmail.com</b></a>
+                    <p class="contakts__link">Адрес: <b>г. Новокузнецк ул. Пирогова д. 14 кв. 45</b></p>
+                    <a href="tel:+79236301649" class="contakts__link">Телефон: <b>+7-923-630-1649</b></a>
+                </div>
+                <div class="contakts__right">
+                    <a href="https://vk.com/aleksandr.filippov1999" class="contats__link-vk">
+                        <img src="img/socials/vk.svg" alt="Вконтакте" class="contakts__img-vk">
+                    </a>
+                    <a href="https://t.me/Filippov_Aleksandr1" class="contakts__link-tg">
+                        <img src="img/socials/tg.svg" alt="telegram" class="contakts__img-tg">
+                    </a>
+                    <a href="https://vk.com/away.php?to=https%3A%2F%2Fmax.ru%2Fu%2Ff9LHodD0cOLRQhnh_BSpEv8lROp39ZZ2eEJXa0HXl-QP1RewB5mvu2wpCV0&utf=1" class="contakts__link-max">
+                        <img src="img/socials/max.svg" alt="max" class="contakts__img-max">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="script/jquery-4.0.0.min.js"></script>
+    <script src="script/script.js"></script>
+</body>
+</html>
