@@ -102,6 +102,7 @@ body{
 .header__list.active {
     display: flex;
     flex-direction: column;
+    gap: 15px;
 }
 
 .burger-btn {

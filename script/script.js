@@ -4,6 +4,11 @@ $(document).ready(function() {
         $('#menu').toggleClass('active');
     });
 
+    $(window).on('scroll', function() {
+        $('#burger').removeClass('active')
+        $('#menu').removeClass('active')
+    })
+
     const $track = $('.skills__list');
     const $container = $('.skills__container');
 
@@ -15,7 +20,6 @@ $(document).ready(function() {
     let $originalItems = $track.children().clone();
     $track.prepend($originalItems);
 
-    // --- ФИКС: считаем ширину только оригиналов ---
     let totalWidth = 0;
     const totalChildren = $track.children().length / 2;
     $track.children().each(function(index) {
@@ -72,33 +76,30 @@ $(document).ready(function() {
     let $image = $('.portfolio__img1');
 
     function autoScroll1() {
-        if (!isAnimating) return; // Если анимация остановлена — выходим
+        if (!isAnimating) return; 
 
         let scrollHeight = $image.height() - $container.height();
 
         $container.animate({ scrollTop: scrollHeight }, 15000, 'linear', function() {
-            if (!isAnimating) return; // Проверка перед возвратом
+            if (!isAnimating) return; 
             $container.animate({ scrollTop: 0 }, 15000, 'linear', function() {
-                if (!isAnimating) return; // Проверка перед рекурсией
+                if (!isAnimating) return; 
                 autoScroll1();
             });
         });
     }
 
-    // Запускаем анимацию
     autoScroll1();
 
-    // Останавливаем при наведении на контейнер
     $container.on('mouseenter', function() {
         isAnimating = false;
-        $container.stop(true); // Останавливаем текущую анимацию
+        $container.stop(true); 
     });
 
-    // Возобновляем при уходе мыши
     $container.on('mouseleave', function() {
         if (!isAnimating) {
             isAnimating = true;
-            autoScroll1(); // Запускаем заново
+            autoScroll1(); 
         }
     });
 });
@@ -108,33 +109,29 @@ $(document).ready(function() {
     let $image = $('.portfolio__img2');
 
     function autoScroll2() {
-        if (!isAnimating) return; // Если анимация остановлена — выходим
+        if (!isAnimating) return; 
 
         let scrollHeight = $image.height() - $container.height();
 
         $container.animate({ scrollTop: scrollHeight }, 15000, 'linear', function() {
-            if (!isAnimating) return; // Проверка перед возвратом
+            if (!isAnimating) return; 
             $container.animate({ scrollTop: 0 }, 15000, 'linear', function() {
-                if (!isAnimating) return; // Проверка перед рекурсией
+                if (!isAnimating) return; 
                 autoScroll2();
             });
         });
     }
 
-    // Запускаем анимацию
     autoScroll2();
 
-    // Останавливаем при наведении на контейнер
     $container.on('mouseenter', function() {
         isAnimating = false;
-        $container.stop(true); // Останавливаем текущую анимацию
     });
 
-    // Возобновляем при уходе мыши
     $container.on('mouseleave', function() {
         if (!isAnimating) {
             isAnimating = true;
-            autoScroll2(); // Запускаем заново
+            autoScroll2(); 
         }
     });
 });
@@ -145,33 +142,31 @@ $(document).ready(function() {
     let $image = $('.portfolio__img3');
 
     function autoScroll3() {
-        if (!isAnimating) return; // Если анимация остановлена — выходим
+        if (!isAnimating) return; 
 
         let scrollHeight = $image.height() - $container.height();
 
         $container.animate({ scrollTop: scrollHeight }, 15000, 'linear', function() {
-            if (!isAnimating) return; // Проверка перед возвратом
+            if (!isAnimating) return; 
             $container.animate({ scrollTop: 0 }, 15000, 'linear', function() {
-                if (!isAnimating) return; // Проверка перед рекурсией
+                if (!isAnimating) return; 
                 autoScroll3();
             });
         });
     }
 
-    // Запускаем анимацию
     autoScroll3();
 
-    // Останавливаем при наведении на контейнер
     $container.on('mouseenter', function() {
         isAnimating = false;
-        $container.stop(true); // Останавливаем текущую анимацию
+        $container.stop(true); 
     });
 
-    // Возобновляем при уходе мыши
+    
     $container.on('mouseleave', function() {
         if (!isAnimating) {
             isAnimating = true;
-            autoScroll3(); // Запускаем заново
+            autoScroll3(); 
         }
     });
 });
